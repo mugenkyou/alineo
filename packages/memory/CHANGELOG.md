@@ -1,5 +1,11 @@
 # @alineo-labs/memory
 
+## 0.3.15
+
+### Patch Changes
+
+- @alineo-labs/core@0.9.7
+
 ## 0.3.14
 
 ### Patch Changes

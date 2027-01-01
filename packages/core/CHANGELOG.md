@@ -1,5 +1,12 @@
 # @drej/core
 
+## 0.9.7
+
+### Patch Changes
+
+- Updated dependencies [c8c2d8e]
+  - @alineo-labs/schema@0.14.1
+
 ## 0.9.6
 
 ### Patch Changes

@@ -1,5 +1,12 @@
 # @drej/postgres
 
+## 0.3.15
+
+### Patch Changes
+
+- @alineo-labs/core@0.9.7
+  - @alineo-labs/ledger@0.2.14
+
 ## 0.3.14
 
 ### Patch Changes

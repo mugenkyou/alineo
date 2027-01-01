@@ -1,5 +1,11 @@
 # @alineo-labs/schema
 
+## 0.14.1
+
+### Patch Changes
+
+- c8c2d8e: Add `HealthResponse`, the shape of alineod's `GET /health`: `{ ok, version, commit }`, where `commit` is the git commit of the alineod image, or `null` when alineod runs from source.
+
 ## 0.14.0
 
 ### Minor Changes
